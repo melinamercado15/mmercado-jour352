@@ -1,0 +1,82 @@
+h1 {
+    font-family: georgia, "Times New Roman", serif;
+    font-size: 36px;
+}
+
+/*this refers to subheads that appear throughout the article*/
+h2 {
+    font-family: "Libre Franklin", "Times New Roman", serif;
+    font-size: 24px;
+}
+
+/*this refers to the main subhead under the headline*/
+.subhead {
+    font-family: "Libre Franklin", "Times New Roman", serif;
+    font-size: 18px;
+    font-style: italic;
+    font-weight: semi-bold;
+    margin-bottom: 20px;
+}
+
+.byline {
+    font-family: Helvetica, arial, sans-serif;
+    font-size: 14px;
+    font-style: italic;
+    margin-bottom: 0;
+}
+
+.dateline {
+    font-family: Helvetica, arial, sans-serif;
+    font-size: 14px;
+    font-style: italic;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+p {
+    font-family: Helvetica, arial, sans-serif;
+    font-size: 16px;
+}
+
+#content {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+#masthead {
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    display: block;
+    margin: 0 auto;
+}   
+
+/*all images are styled the same*/
+#img {
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    display: block;
+    margin: 0 auto;
+}
+
+.pullquote {
+    font-family: "Libre Franklin", "Times New Roman", serif;
+    font-size: 24px;
+    font-style: italic;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    margin-left: 15px;
+    padding-left: 15px;
+    border-left: 5px solid #ccc;
+    color: #2E1FFF
+}
+
+figcaption {
+    font-family: Helvetica, arial, sans-serif;
+    font-size: 12px;
+    font-style: italic;
+    margin-top: 5px;
+    margin-bottom: 20px;
+}
