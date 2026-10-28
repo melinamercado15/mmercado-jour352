@@ -1,0 +1,169 @@
+.custom-navbar {
+    background-color: #696E49
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link,
+.navbar .nav-link:focus,
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: #FFFFFF;
+}
+
+.container {
+    padding-left: 60px;
+    padding-right: 60px;
+}
+
+.About-Me {
+    text-align: center;
+    color: #696E49;
+    font-size: 36px;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-weight: bold;
+}
+
+
+/*experience section styling*/
+.Experience {
+    color: #696E49;
+    font-size: 36px;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.jobtitle {
+    font-size: 24px;
+    font-weight: bold;
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
+.organization {
+    font-size: 20px;
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
+.date {
+    font-size: 16px;
+    font-style: italic;
+}
+
+.description {
+    font-size: 16px;
+}
+
+.experience-row {
+    margin-bottom: 40px;
+}
+
+
+/*education section styling*/
+.Education {
+    color: #696E49;
+    font-size: 36px;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.school {
+    font-size: 24px;
+    font-weight: bold;
+    font-family: Georgia, 'Times New Roman', serif;
+
+}
+
+.degree {
+    font-size: 20px;
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
+.education-row {
+    margin-bottom: 40px;
+}
+
+
+/*skills section styling*/
+.Skills {
+    color: #696E49;
+    font-size: 36px;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.skill {
+    font-size: 24px;
+    font-weight: bold;
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
+.skills-row {
+    margin-bottom: 40px;
+}
+
+
+
+p {
+    font-family: 'Times New Roman', georgia, serif;
+}
+
+#contact {
+    color: #696E49;
+    font-size: 24px;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-weight: bold;
+}
+
+#contacts {
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
+footer {
+    background-color: #696E49;
+}
+
+.footer {
+    color: #FFFFFF;
+}
+
+.footer p,
+.footer span,
+.footer a,
+.footer i {
+    color: #FFFFFF;
+}
+
+hr {
+    display: block;
+    width: 80%;
+    height: 2px;
+    background-color: #696E49;
+    border: none;
+    margin: 30px auto;
+    opacity: 1;
+}
+
+
+
+
+@media screen and (max-width: 576px) {
+    .container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .About-Me,
+    .Experience,
+    .Education,
+    .Skills {
+        font-size: 30px;
+    }
+
+    .jobtitle,
+    .school,
+    .skill {
+        font-size: 20px;
+    }
+}
