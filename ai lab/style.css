@@ -1,0 +1,371 @@
+
+/* =========================================
+   GENERAL PAGE STYLING
+   ========================================= */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Lato', Arial, sans-serif;
+    color: #222222;
+    background-color: #FFFFFF;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+/* Olive-green color used throughout the website */
+:root {
+    --olive: #696E49;
+    --white: #FFFFFF;
+    --dark-text: #222222;
+}
+
+/* =========================================
+   NAVIGATION BAR
+   ========================================= */
+
+.custom-navbar {
+    background-color: var(--olive);
+    padding: 12px 5%;
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link,
+.navbar .nav-link:focus {
+    color: var(--white);
+}
+
+.navbar .navbar-brand {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.navbar .nav-link {
+    margin-left: 12px;
+    font-size: 16px;
+    transition: opacity 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+    color: var(--white);
+    opacity: 0.7;
+}
+
+/* Make the collapsed navigation button visible */
+.navbar-toggler {
+    border-color: var(--white);
+}
+
+.navbar-toggler:focus {
+    box-shadow: 0 0 0 0.15rem rgba(255, 255, 255, 0.5);
+}
+
+.navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+}
+
+/* =========================================
+   PAGE TOPPER IMAGE
+   ========================================= */
+
+.page-header {
+    width: 100%;
+    text-align: center;
+}
+
+.page-topper {
+    display: block;
+    width: 100%;
+    max-width: 1200px;
+    height: auto;
+    margin: 0 auto;
+}
+
+/* =========================================
+   MAIN RESUME CONTENT
+   ========================================= */
+
+.resume-content {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 45px;
+}
+
+.about-row {
+    padding-top: 35px;
+    padding-bottom: 15px;
+}
+
+.resume-section {
+    margin-bottom: 35px;
+    scroll-margin-top: 25px;
+}
+
+/* Shared heading style */
+.section-heading {
+    color: var(--olive);
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.description {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-top: 8px;
+    margin-bottom: 24px;
+}
+
+/* =========================================
+   EXPERIENCE SECTION
+   ========================================= */
+
+.resume-entry {
+    margin-bottom: 28px;
+}
+
+.jobtitle,
+.school,
+.skill {
+    color: var(--dark-text);
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 23px;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.organization,
+.degree {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 19px;
+    margin-bottom: 2px;
+}
+
+.date {
+    font-size: 15px;
+    font-style: italic;
+    color: #555555;
+    margin-bottom: 8px;
+}
+
+/* =========================================
+   EDUCATION SECTION
+   ========================================= */
+
+.school {
+    font-size: 23px;
+}
+
+/* =========================================
+   SKILLS SECTION
+   ========================================= */
+
+.skill {
+    font-size: 22px;
+}
+
+/* =========================================
+   CONTACT SECTION
+   ========================================= */
+
+.contact-row {
+    padding-bottom: 20px;
+}
+
+.contact-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.contact-list li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+    font-size: 16px;
+}
+
+.contact-list i {
+    color: var(--olive);
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+.contact-list a {
+    color: var(--olive);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.contact-list a:hover {
+    color: #45492F;
+}
+
+/* =========================================
+   HORIZONTAL DIVIDERS
+   ========================================= */
+
+hr {
+    width: 85%;
+    height: 2px;
+    border: 0;
+    background-color: var(--olive);
+    opacity: 1;
+    margin: 30px auto;
+}
+
+/* =========================================
+   FOOTER
+   ========================================= */
+
+.footer {
+    background-color: var(--olive);
+    color: var(--white);
+    text-align: center;
+    padding: 30px 20px 15px;
+    margin-top: 20px;
+}
+
+.footer-content {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.footer-name {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 24px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.footer-description {
+    font-size: 15px;
+    margin: 2px 0 18px;
+}
+
+/* =========================================
+   SOCIAL MEDIA ICON BUTTONS
+   ========================================= */
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+/* Circular icon buttons */
+.social-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border: 2px solid var(--white);
+    border-radius: 50%;
+    background-color: transparent;
+    color: var(--white);
+    font-size: 22px;
+    text-decoration: none;
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+/* Hover effect */
+.social-btn:hover {
+    background-color: var(--white);
+    color: var(--olive);
+    transform: translateY(-4px);
+}
+
+/* Visible keyboard focus */
+.social-btn:focus-visible {
+    outline: 3px solid var(--white);
+    outline-offset: 4px;
+}
+
+/* Footer copyright */
+.copyright {
+    font-size: 13px;
+    margin: 18px 0 0;
+    opacity: 0.9;
+}
+
+/* =========================================
+   MOBILE RESPONSIVE STYLING
+   ========================================= */
+
+@media screen and (max-width: 576px) {
+
+    .custom-navbar {
+        padding: 10px 15px;
+    }
+
+    .navbar .navbar-brand {
+        font-size: 20px;
+    }
+
+    .navbar .nav-link {
+        margin-left: 0;
+        padding: 8px 0;
+    }
+
+    .resume-content {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .about-row {
+        padding-top: 25px;
+    }
+
+    .section-heading {
+        font-size: 30px;
+        margin-bottom: 20px;
+    }
+
+    .jobtitle,
+    .school,
+    .skill {
+        font-size: 20px;
+    }
+
+    .organization,
+    .degree {
+        font-size: 17px;
+    }
+
+    .description {
+        font-size: 15px;
+    }
+
+    .resume-section {
+        margin-bottom: 25px;
+    }
+
+    hr {
+        width: 90%;
+        margin: 25px auto;
+    }
+
+    .footer {
+        padding: 25px 15px 12px;
+    }
+
+    .social-links {
+        gap: 12px;
+    }
+
+    .social-btn {
+        width: 44px;
+        height: 44px;
+        font-size: 20px;
+    }
+}
