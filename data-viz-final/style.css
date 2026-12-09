@@ -189,6 +189,45 @@ html {
     visibility: visible;
     opacity: 1;
 }
+
+/* Pull Quote */
+.pull-quote {
+    max-width: 750px;
+    margin: 55px auto;
+    padding: 30px 40px;
+    border-left: 6px solid #b22222;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+    position: relative;
+}
+
+.pull-quote .quote-mark {
+    font-family: Georgia, serif;
+    font-size: 75px;
+    color: #b22222;
+    line-height: 0.8;
+    display: block;
+}
+
+.pull-quote p {
+    font-family: Georgia, serif;
+    font-size: clamp(24px, 3vw, 34px);
+    font-weight: bold;
+    line-height: 1.4;
+    color: #222;
+    margin: 10px 0 20px;
+}
+
+.pull-quote .quote-attribution {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #777;
+    font-weight: bold;
+}
+
 /*footer*/
 
 .site-footer {
@@ -240,5 +279,13 @@ html {
 
     .article {
         padding: 35px 20px;
+    }
+    .pull-quote {
+        margin: 35px 10px;
+        padding: 25px 20px;
+    }
+
+    .pull-quote p {
+        font-size: 23px;
     }
 }
